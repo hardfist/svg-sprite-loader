@@ -1,6 +1,6 @@
 {
-  "name": "svg-sprite-loader",
-  "version": "6.0.11",
+  "name": "rspack-svg-sprite-loader",
+  "version": "6.0.12",
   "description": "Webpack loader for creating SVG sprites",
   "keywords": [
     "svg",
